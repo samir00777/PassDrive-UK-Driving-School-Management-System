@@ -1,4 +1,5 @@
 import { Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
+import { Link } from "react-router-dom";
 import { FOOTER_COLUMNS, SITE_INFO } from "@/data/content";
 
 export function Footer() {
@@ -10,7 +11,7 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Column 1: Brand heritage summary */}
           <div className="space-y-4">
-            <a href="/" className="inline-flex items-center gap-2.5">
+            <Link to="/" className="inline-flex items-center gap-2.5">
               <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-gold/40 bg-racing-green text-gold">
                 <ShieldCheck className="h-5 w-5" aria-hidden="true" />
               </span>
@@ -18,7 +19,7 @@ export function Footer() {
                 {SITE_INFO.brandName}{" "}
                 <span className="font-normal text-cream">{SITE_INFO.brandRegion}</span>
               </span>
-            </a>
+            </Link>
             <p className="text-sm leading-relaxed text-cream/75">
               DVSA-aligned manual and automatic driving tuition built around safety, clarity, and
               calm road craft across the United Kingdom.
@@ -48,12 +49,12 @@ export function Footer() {
               <ul className="space-y-2.5 text-sm">
                 {col.links.map((link) => (
                   <li key={link.label}>
-                    <a
-                      href={link.href}
+                    <Link
+                      to={link.href}
                       className="text-cream/80 transition-colors hover:text-gold focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
                     >
                       {link.label}
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>

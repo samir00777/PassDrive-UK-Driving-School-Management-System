@@ -1,5 +1,6 @@
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
+import { Link } from "react-router-dom";
 import { AnimatedGradientText } from "@/components/ui/animated-gradient-text";
 import BlurText from "@/components/ui/blur-text";
 import { ShimmerButton } from "@/components/ui/shimmer-button";
@@ -61,7 +62,7 @@ export function Hero() {
 
           {/* Dual CTAs */}
           <div className="mt-9 flex flex-wrap items-center gap-4">
-            <a href="/book" className="inline-block">
+            <Link to="/book" className="inline-block">
               <ShimmerButton
                 shimmerColor="#FAF8F2"
                 background="#D4AF37"
@@ -72,14 +73,14 @@ export function Hero() {
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </span>
               </ShimmerButton>
-            </a>
+            </Link>
 
-            <a
-              href="/lessons"
+            <Link
+              to="/lessons"
               className="inline-flex items-center justify-center rounded-full border border-gold/50 bg-racing-green-dark/50 px-7 py-3.5 text-sm font-semibold text-cream transition-colors hover:border-gold hover:bg-racing-green-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
             >
               {HERO_CONTENT.secondaryCta}
-            </a>
+            </Link>
           </div>
 
           {/* Trust micro-signals */}

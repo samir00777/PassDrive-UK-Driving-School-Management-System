@@ -1,4 +1,5 @@
 import { ArrowRight, Check, Award } from "lucide-react";
+import { Link } from "react-router-dom";
 import { BlurFade } from "@/components/ui/blur-fade";
 import { ABOUT_CONTENT } from "@/data/content";
 
@@ -39,13 +40,13 @@ export function About() {
             </ul>
 
             <div className="mt-8">
-              <a
-                href="/instructors"
+              <Link
+                to="/instructors"
                 className="inline-flex items-center gap-2 font-semibold text-racing-green transition-colors hover:text-gold-dark focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
               >
                 <span>{ABOUT_CONTENT.ctaLabel}</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </a>
+              </Link>
             </div>
           </div>
         </BlurFade>
