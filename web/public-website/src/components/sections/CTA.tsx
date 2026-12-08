@@ -1,7 +1,8 @@
 import { useState, type FormEvent } from "react";
-import { MailCheck } from "lucide-react";
+import { AlertCircle, MailCheck } from "lucide-react";
 import { BorderBeam } from "@/components/ui/border-beam";
 import { CTA_CONTENT } from "@/data/content";
+import { ApiError, apiPost } from "@/lib/api";
 
 type SubmitStatus = "idle" | "loading" | "success" | "error";
 
@@ -18,14 +19,21 @@ export function CTA() {
     setFeedback("");
 
     try {
-      // Placeholder submission until Django API client is wired in the next step
-      await Promise.resolve();
+      await apiPost("/newsletter/", { email: email.trim() });
       setStatus("success");
       setFeedback("Thank you. You are subscribed for PassDrive UK updates.");
       setEmail("");
-    } catch {
+    } catch (error) {
       setStatus("error");
-      setFeedback("Unable to subscribe right now. Please try again shortly.");
+      if (error instanceof ApiError) {
+        setFeedback(
+          `Subscription service returned ${error.status}. Please try again once the Django endpoint is active.`
+        );
+      } else {
+        setFeedback(
+          "Our newsletter server is not connected yet. Please try again shortly or contact us directly."
+        );
+      }
     }
   };
 
@@ -82,10 +90,14 @@ export function CTA() {
               <p
                 role="status"
                 className={`mt-4 inline-flex items-center gap-2 text-sm font-medium ${
-                  status === "success" ? "text-gold-light" : "text-red-300"
+                  status === "success" ? "text-gold-light" : "text-amber-200"
                 }`}
               >
-                {status === "success" && <MailCheck className="h-4 w-4" aria-hidden="true" />}
+                {status === "success" ? (
+                  <MailCheck className="h-4 w-4 shrink-0" aria-hidden="true" />
+                ) : (
+                  <AlertCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
+                )}
                 <span>{feedback}</span>
               </p>
             )}
