@@ -1,4 +1,8 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
 
 @theme {
   --color-racing-green: #0E4D47;
@@ -12,12 +16,62 @@
   --font-body: "Inter", sans-serif;
 }
 
+@theme inline {
+  --font-heading: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+:root {
+  --background: #FAF8F2;
+  --foreground: #0A3833;
+  --card: #FFFFFF;
+  --card-foreground: #0A3833;
+  --popover: #FFFFFF;
+  --popover-foreground: #0A3833;
+  --primary: #0E4D47;
+  --primary-foreground: #FAF8F2;
+  --secondary: #F2EFE4;
+  --secondary-foreground: #0A3833;
+  --muted: #F2EFE4;
+  --muted-foreground: #46615D;
+  --accent: #D4AF37;
+  --accent-foreground: #0A3833;
+  --destructive: #B91C1C;
+  --border: #D9D5C7;
+  --input: #D9D5C7;
+  --ring: #D4AF37;
+  --radius: 0.625rem;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
     font-family: var(--font-body);
     background-color: var(--color-cream);
-    color: #132220;
+    color: var(--color-racing-green-dark);
   }
 
   body {
@@ -26,6 +80,7 @@
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    @apply bg-background text-foreground;
   }
 
   h1,
@@ -33,6 +88,10 @@
   h3,
   h4 {
     font-family: var(--font-heading);
+  }
+
+  * {
+    @apply border-border outline-ring/50;
   }
 }
 
