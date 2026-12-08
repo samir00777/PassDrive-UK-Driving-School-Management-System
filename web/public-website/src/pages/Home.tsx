@@ -1,6 +1,8 @@
+import { About } from "@/components/sections/About";
 import { Features } from "@/components/sections/Features";
 import { Hero } from "@/components/sections/Hero";
 import { Stats } from "@/components/sections/Stats";
+import { Testimonials } from "@/components/sections/Testimonials";
 
 export function Home() {
   return (
@@ -8,6 +10,8 @@ export function Home() {
       <Hero />
       <Features />
       <Stats />
+      <About />
+      <Testimonials />
     </>
   );
 }
