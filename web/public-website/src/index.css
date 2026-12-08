@@ -5,13 +5,13 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme {
-  --color-racing-green: #0E4D47;
-  --color-racing-green-dark: #0A3833;
-  --color-racing-green-light: #1A6B63;
-  --color-gold: #D4AF37;
-  --color-gold-light: #E8C964;
-  --color-gold-dark: #B8962E;
-  --color-cream: #FAF8F2;
+  --color-racing-green: #0e4d47;
+  --color-racing-green-dark: #0a3833;
+  --color-racing-green-light: #1a6b63;
+  --color-gold: #d4af37;
+  --color-gold-light: #e8c964;
+  --color-gold-dark: #b8962e;
+  --color-cream: #faf8f2;
   --font-heading: "Playfair Display", serif;
   --font-body: "Inter", sans-serif;
 }
@@ -59,66 +59,68 @@
     }
   }
   @keyframes shimmer-slide {
-  to {
-    transform: translate(calc(100cqw - 100%), 0);
+    to {
+      transform: translate(calc(100cqw - 100%), 0);
     }
   }
   @keyframes spin-around {
-  0% {
-    transform: translateZ(0) rotate(0);
+    0% {
+      transform: translateZ(0) rotate(0);
     }
-  15%, 35% {
-    transform: translateZ(0) rotate(90deg);
+    15%,
+    35% {
+      transform: translateZ(0) rotate(90deg);
     }
-  65%, 85% {
-    transform: translateZ(0) rotate(270deg);
+    65%,
+    85% {
+      transform: translateZ(0) rotate(270deg);
     }
-  100% {
-    transform: translateZ(0) rotate(360deg);
+    100% {
+      transform: translateZ(0) rotate(360deg);
     }
   }
   @keyframes marquee {
-  from {
-    transform: translateX(0);
+    from {
+      transform: translateX(0);
     }
-  to {
-    transform: translateX(calc(-100% - var(--gap)));
+    to {
+      transform: translateX(calc(-100% - var(--gap)));
     }
   }
   @keyframes marquee-vertical {
-  from {
-    transform: translateY(0);
+    from {
+      transform: translateY(0);
     }
-  to {
-    transform: translateY(calc(-100% - var(--gap)));
+    to {
+      transform: translateY(calc(-100% - var(--gap)));
     }
   }
   @keyframes gradient {
-  to {
-    background-position: var(--bg-size, 300%) 0;
+    to {
+      background-position: var(--bg-size, 300%) 0;
     }
   }
 }
 
 :root {
-  --background: #FAF8F2;
-  --foreground: #0A3833;
-  --card: #FFFFFF;
-  --card-foreground: #0A3833;
-  --popover: #FFFFFF;
-  --popover-foreground: #0A3833;
-  --primary: #0E4D47;
-  --primary-foreground: #FAF8F2;
-  --secondary: #F2EFE4;
-  --secondary-foreground: #0A3833;
-  --muted: #F2EFE4;
-  --muted-foreground: #46615D;
-  --accent: #D4AF37;
-  --accent-foreground: #0A3833;
-  --destructive: #B91C1C;
-  --border: #D9D5C7;
-  --input: #D9D5C7;
-  --ring: #D4AF37;
+  --background: #faf8f2;
+  --foreground: #0a3833;
+  --card: #ffffff;
+  --card-foreground: #0a3833;
+  --popover: #ffffff;
+  --popover-foreground: #0a3833;
+  --primary: #0e4d47;
+  --primary-foreground: #faf8f2;
+  --secondary: #f2efe4;
+  --secondary-foreground: #0a3833;
+  --muted: #f2efe4;
+  --muted-foreground: #46615d;
+  --accent: #d4af37;
+  --accent-foreground: #0a3833;
+  --destructive: #b91c1c;
+  --border: #d9d5c7;
+  --input: #d9d5c7;
+  --ring: #d4af37;
   --radius: 0.625rem;
 }
 

@@ -14,12 +14,8 @@ const About = lazy(() =>
 const Testimonials = lazy(() =>
   import("@/components/sections/Testimonials").then((mod) => ({ default: mod.Testimonials }))
 );
-const FAQ = lazy(() =>
-  import("@/components/sections/FAQ").then((mod) => ({ default: mod.FAQ }))
-);
-const CTA = lazy(() =>
-  import("@/components/sections/CTA").then((mod) => ({ default: mod.CTA }))
-);
+const FAQ = lazy(() => import("@/components/sections/FAQ").then((mod) => ({ default: mod.FAQ })));
+const CTA = lazy(() => import("@/components/sections/CTA").then((mod) => ({ default: mod.CTA })));
 
 function SectionFallback() {
   return (

@@ -4,11 +4,7 @@ import { ABOUT_CONTENT } from "@/data/content";
 
 export function About() {
   return (
-    <section
-      id="about"
-      aria-labelledby="about-heading"
-      className="bg-white py-20 sm:py-24"
-    >
+    <section id="about" aria-labelledby="about-heading" className="bg-white py-20 sm:py-24">
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
         {/* Left column: editorial heritage narrative */}
         <BlurFade inView delay={0.05}>

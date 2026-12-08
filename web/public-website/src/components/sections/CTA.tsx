@@ -38,14 +38,16 @@ export function CTA() {
   };
 
   return (
-    <section
-      id="newsletter"
-      aria-labelledby="cta-heading"
-      className="bg-cream py-20 sm:py-24"
-    >
+    <section id="newsletter" aria-labelledby="cta-heading" className="bg-cream py-20 sm:py-24">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div className="relative overflow-hidden rounded-3xl border border-gold/40 bg-linear-to-br from-racing-green via-racing-green-dark to-racing-green p-8 text-cream shadow-2xl sm:p-12 lg:p-14">
-          <BorderBeam size={180} duration={10} colorFrom="#D4AF37" colorTo="#E8C964" borderWidth={2} />
+          <BorderBeam
+            size={180}
+            duration={10}
+            colorFrom="#D4AF37"
+            colorTo="#E8C964"
+            borderWidth={2}
+          />
 
           <div className="relative z-10 mx-auto max-w-2xl text-center">
             <p className="text-xs font-semibold tracking-[0.22em] text-gold uppercase">

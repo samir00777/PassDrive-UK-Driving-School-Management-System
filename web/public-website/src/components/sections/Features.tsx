@@ -20,11 +20,7 @@ export function Features() {
   }));
 
   return (
-    <section
-      id="features"
-      aria-labelledby="features-heading"
-      className="bg-cream py-20 sm:py-24"
-    >
+    <section id="features" aria-labelledby="features-heading" className="bg-cream py-20 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-xs font-semibold tracking-[0.22em] text-gold-dark uppercase">

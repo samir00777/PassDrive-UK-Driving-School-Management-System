@@ -10,8 +10,7 @@
  *   CORS_ALLOW_CREDENTIALS = True
  */
 
-const RAW_BASE_URL =
-  import.meta.env.VITE_API_URL?.trim().replace(/\/+$/, "") || "/api";
+const RAW_BASE_URL = import.meta.env.VITE_API_URL?.trim().replace(/\/+$/, "") || "/api";
 
 const UNSAFE_HTTP_METHODS = new Set(["POST", "PUT", "PATCH", "DELETE"]);
 

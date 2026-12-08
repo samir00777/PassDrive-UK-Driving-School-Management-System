@@ -1,13 +1,7 @@
 import { useState } from "react";
 import { Menu, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import {
-  Sheet,
-  SheetContent,
-  SheetHeader,
-  SheetTitle,
-  SheetTrigger,
-} from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { NAV_LINKS, SITE_INFO } from "@/data/content";
 import { useScrolled } from "@/hooks/useScrolled";
 import { cn } from "@/lib/utils";

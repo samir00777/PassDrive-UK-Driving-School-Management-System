@@ -46,13 +46,12 @@ export function Testimonials() {
               className="flex w-80 shrink-0 flex-col justify-between rounded-2xl border border-racing-green/15 bg-white p-6 shadow-xs sm:w-96"
             >
               <div>
-                <div className="flex items-center gap-1" aria-label={`${item.rating} out of 5 stars`}>
+                <div
+                  className="flex items-center gap-1"
+                  aria-label={`${item.rating} out of 5 stars`}
+                >
                   {Array.from({ length: item.rating }).map((_, idx) => (
-                    <Star
-                      key={idx}
-                      className="h-4 w-4 fill-gold text-gold"
-                      aria-hidden="true"
-                    />
+                    <Star key={idx} className="h-4 w-4 fill-gold text-gold" aria-hidden="true" />
                   ))}
                 </div>
                 <blockquote className="mt-4 text-sm leading-relaxed text-racing-green-dark">

@@ -8,11 +8,7 @@ import { FAQ_CONTENT } from "@/data/content";
 
 export function FAQ() {
   return (
-    <section
-      id="faq"
-      aria-labelledby="faq-heading"
-      className="bg-white py-20 sm:py-24"
-    >
+    <section id="faq" aria-labelledby="faq-heading" className="bg-white py-20 sm:py-24">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
           <p className="text-xs font-semibold tracking-[0.22em] text-gold-dark uppercase">

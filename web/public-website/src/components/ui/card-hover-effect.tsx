@@ -20,12 +20,7 @@ export const HoverEffect = ({
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <div
-      className={cn(
-        "grid grid-cols-1 gap-4 py-6 md:grid-cols-2 lg:grid-cols-3",
-        className
-      )}
-    >
+    <div className={cn("grid grid-cols-1 gap-4 py-6 md:grid-cols-2 lg:grid-cols-3", className)}>
       {items.map((item, idx) => (
         <motion.div
           key={item.title}
@@ -69,13 +64,7 @@ export const HoverEffect = ({
   );
 };
 
-export const Card = ({
-  className,
-  children,
-}: {
-  className?: string;
-  children: ReactNode;
-}) => {
+export const Card = ({ className, children }: { className?: string; children: ReactNode }) => {
   return (
     <div
       className={cn(
@@ -88,13 +77,7 @@ export const Card = ({
   );
 };
 
-export const CardTitle = ({
-  className,
-  children,
-}: {
-  className?: string;
-  children: ReactNode;
-}) => {
+export const CardTitle = ({ className, children }: { className?: string; children: ReactNode }) => {
   return (
     <h3
       className={cn(
@@ -115,12 +98,7 @@ export const CardDescription = ({
   children: ReactNode;
 }) => {
   return (
-    <p
-      className={cn(
-        "mt-3 text-sm leading-relaxed text-muted-foreground",
-        className
-      )}
-    >
+    <p className={cn("mt-3 text-sm leading-relaxed text-muted-foreground", className)}>
       {children}
     </p>
   );
