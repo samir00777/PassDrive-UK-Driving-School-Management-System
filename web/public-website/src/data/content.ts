@@ -33,6 +33,9 @@ export interface FaqItem {
   answer: string;
 }
 
+// Single-line brand constant for the public website (change here if the trading name updates).
+export const BRAND_NAME = "Drive2Pass";
+
 export const SITE_INFO = {
   brandName: "PassDrive",
   brandRegion: "UK",
