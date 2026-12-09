@@ -4,6 +4,7 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { ScrollToTop } from "@/components/layout/ScrollToTop";
+import { CookieConsentBanner } from "@/components/shared/CookieConsentBanner";
 
 const Home = lazy(() => import("@/pages/Home"));
 const Lessons = lazy(() => import("@/pages/Lessons"));
@@ -53,6 +54,7 @@ export function App() {
             </Suspense>
           </main>
           <Footer />
+          <CookieConsentBanner />
         </div>
       </BrowserRouter>
     </MotionConfig>
