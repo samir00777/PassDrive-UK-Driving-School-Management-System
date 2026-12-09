@@ -3,12 +3,14 @@ import { Link } from "react-router-dom";
 import { AboutConduct } from "@/components/sections/AboutConduct";
 import { AboutHistory } from "@/components/sections/AboutHistory";
 import { AboutMission } from "@/components/sections/AboutMission";
-import { ABOUT_CTA, ABOUT_HERO } from "@/data/about";
+import { SeoHead } from "@/components/shared/SeoHead";
+import { ABOUT_CTA, ABOUT_HERO, ABOUT_META } from "@/data/about";
 
 // Public About Us page (/about). Reuses Navbar and Footer provided by App.tsx.
 export function About() {
   return (
     <>
+      <SeoHead title={ABOUT_META.title} description={ABOUT_META.description} path="/about" />
       {/* Page Hero with racing-green banner, breadcrumb, serif h1, and subtitle */}
       <section
         aria-labelledby="about-hero-heading"
