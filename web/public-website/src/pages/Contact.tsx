@@ -1,5 +1,6 @@
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
+import { ContactForm } from "@/components/forms/ContactForm";
 import { PageBanner } from "@/components/layout/PageBanner";
 import { OPENING_HOURS } from "@/data/catalog";
 import { SITE_INFO } from "@/data/content";
@@ -56,20 +57,18 @@ export function Contact() {
             </div>
           </div>
 
-          <div className="rounded-2xl border border-racing-green/15 bg-white p-7 shadow-xs">
+          <div className="rounded-2xl border border-racing-green/15 bg-white p-7 shadow-xs sm:p-8">
             <h2 className="font-heading text-2xl font-semibold text-racing-green-dark">
               Send a General Enquiry
             </h2>
-            <p className="mt-2 text-sm text-muted-foreground">
-              Looking to start driving lessons? Use our dedicated{" "}
+            <p className="mt-2 mb-6 text-sm text-muted-foreground">
+              Looking to book lessons right away? Use our{" "}
               <Link to="/book" className="font-semibold text-racing-green underline">
-                Lesson Booking Enquiry
+                Booking Enquiry Form
               </Link>{" "}
-              or message our team below.
+              or message us below.
             </p>
-            <div className="mt-6 rounded-xl border border-border bg-cream/50 p-6 text-sm text-muted-foreground">
-              Validated contact form will be connected in the next step.
-            </div>
+            <ContactForm />
           </div>
         </div>
       </section>

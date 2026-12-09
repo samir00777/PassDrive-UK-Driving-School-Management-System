@@ -1,3 +1,4 @@
+import { BookingForm } from "@/components/forms/BookingForm";
 import { PageBanner } from "@/components/layout/PageBanner";
 
 export function Book() {
@@ -10,13 +11,15 @@ export function Book() {
       />
       <section className="bg-cream py-16 sm:py-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <div className="rounded-2xl border border-racing-green/15 bg-white p-8 shadow-xs">
+          <div className="rounded-2xl border border-racing-green/15 bg-white p-7 shadow-xs sm:p-10">
             <h2 className="font-heading text-2xl font-semibold text-racing-green-dark">
               Pupil Booking Enquiry
             </h2>
-            <p className="mt-2 text-sm text-muted-foreground">
-              Full validated booking form arriving in the next commit.
+            <p className="mt-2 mb-7 text-sm text-muted-foreground">
+              Fields marked with * are required. No payment is taken until your first lesson slot is
+              confirmed with your instructor.
             </p>
+            <BookingForm />
           </div>
         </div>
       </section>
