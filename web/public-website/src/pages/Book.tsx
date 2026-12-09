@@ -1,9 +1,15 @@
 import { BookingForm } from "@/components/forms/BookingForm";
 import { PageBanner } from "@/components/layout/PageBanner";
+import { SeoHead } from "@/components/shared/SeoHead";
 
 export function Book() {
   return (
     <>
+      <SeoHead
+        title="Book a Driving Lesson"
+        description="Submit a driving lesson booking enquiry with your UK postcode, manual or automatic preference, and preferred schedule."
+        path="/book"
+      />
       <PageBanner
         eyebrow="Start Your Journey"
         title="Book a Driving Lesson Enquiry"

@@ -1,9 +1,15 @@
 import { PageBanner } from "@/components/layout/PageBanner";
+import { SeoHead } from "@/components/shared/SeoHead";
 
 // PLACEHOLDER UK Cookie Policy — review alongside final analytics & Django session cookie usage.
 export function Cookies() {
   return (
     <>
+      <SeoHead
+        title="Cookie Policy"
+        description="Details of strictly necessary security cookies and optional analytics consent preferences at PassDrive UK."
+        path="/cookies"
+      />
       <PageBanner
         eyebrow="PECR & Cookie Compliance"
         title="Cookie Policy"

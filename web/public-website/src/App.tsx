@@ -1,5 +1,6 @@
 import { lazy, Suspense } from "react";
 import { MotionConfig } from "motion/react";
+import { HelmetProvider } from "react-helmet-async";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
@@ -32,34 +33,36 @@ function PageLoader() {
 
 export function App() {
   return (
-    // MotionConfig reducedMotion="user" respects the visitor's OS reduced-motion preference globally
-    <MotionConfig reducedMotion="user">
-      <BrowserRouter>
-        <ScrollToTop />
-        <div className="flex min-h-screen flex-col bg-cream text-racing-green-dark">
-          <Navbar />
-          <main className="flex-1">
-            <Suspense fallback={<PageLoader />}>
-              <Routes>
-                <Route path="/" element={<Home />} />
-                <Route path="/lessons" element={<Lessons />} />
-                <Route path="/instructors" element={<Instructors />} />
-                <Route path="/areas" element={<Areas />} />
-                <Route path="/about" element={<AboutPage />} />
-                <Route path="/contact" element={<Contact />} />
-                <Route path="/book" element={<Book />} />
-                <Route path="/privacy" element={<Privacy />} />
-                <Route path="/cookies" element={<Cookies />} />
-                <Route path="*" element={<NotFound />} />
-              </Routes>
-            </Suspense>
-          </main>
-          <Footer />
-          <FloatingContactButtons />
-          <CookieConsentBanner />
-        </div>
-      </BrowserRouter>
-    </MotionConfig>
+    <HelmetProvider>
+      {/* MotionConfig reducedMotion="user" respects the visitor's OS reduced-motion preference globally */}
+      <MotionConfig reducedMotion="user">
+        <BrowserRouter>
+          <ScrollToTop />
+          <div className="flex min-h-screen flex-col bg-cream text-racing-green-dark">
+            <Navbar />
+            <main className="flex-1">
+              <Suspense fallback={<PageLoader />}>
+                <Routes>
+                  <Route path="/" element={<Home />} />
+                  <Route path="/lessons" element={<Lessons />} />
+                  <Route path="/instructors" element={<Instructors />} />
+                  <Route path="/areas" element={<Areas />} />
+                  <Route path="/about" element={<AboutPage />} />
+                  <Route path="/contact" element={<Contact />} />
+                  <Route path="/book" element={<Book />} />
+                  <Route path="/privacy" element={<Privacy />} />
+                  <Route path="/cookies" element={<Cookies />} />
+                  <Route path="*" element={<NotFound />} />
+                </Routes>
+              </Suspense>
+            </main>
+            <Footer />
+            <FloatingContactButtons />
+            <CookieConsentBanner />
+          </div>
+        </BrowserRouter>
+      </MotionConfig>
+    </HelmetProvider>
   );
 }
 

@@ -1,12 +1,18 @@
 import { Check } from "lucide-react";
 import { Link } from "react-router-dom";
 import { PageBanner } from "@/components/layout/PageBanner";
+import { SeoHead } from "@/components/shared/SeoHead";
 import { LESSON_PACKAGES } from "@/data/catalog";
 
 // PLACEHOLDER prices in GBP (£) — replace with final regional tariffs from Django API
 export function Lessons() {
   return (
     <>
+      <SeoHead
+        title="Driving Lessons & Prices"
+        description="Compare manual, automatic, intensive fast-track, Pass Plus, and refresher driving lesson prices in GBP (£) at PassDrive UK."
+        path="/lessons"
+      />
       <PageBanner
         eyebrow="Tuition & Tariffs"
         title="Lessons & Transparent Prices"

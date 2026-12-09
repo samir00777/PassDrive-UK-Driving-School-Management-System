@@ -2,12 +2,18 @@ import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
 import { ContactForm } from "@/components/forms/ContactForm";
 import { PageBanner } from "@/components/layout/PageBanner";
+import { SeoHead } from "@/components/shared/SeoHead";
 import { OPENING_HOURS } from "@/data/catalog";
 import { SITE_INFO } from "@/data/content";
 
 export function Contact() {
   return (
     <>
+      <SeoHead
+        title="Contact PassDrive UK"
+        description="Contact PassDrive UK pupil support for instructor availability, opening hours, and driving school enquiries."
+        path="/contact"
+      />
       <PageBanner
         eyebrow="Get In Touch"
         title="Contact PassDrive UK"

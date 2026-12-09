@@ -1,12 +1,18 @@
 import { ShieldCheck, Car, MapPin } from "lucide-react";
 import { Link } from "react-router-dom";
 import { PageBanner } from "@/components/layout/PageBanner";
+import { SeoHead } from "@/components/shared/SeoHead";
 import { INSTRUCTORS } from "@/data/catalog";
 
 // PLACEHOLDER instructor profiles — replace with verified DVSA ADI roster from Django API
 export function Instructors() {
   return (
     <>
+      <SeoHead
+        title="DVSA Approved Driving Instructors"
+        description="Meet PassDrive UK Grade A and Grade B DVSA Approved Driving Instructors covering manual and automatic tuition."
+        path="/instructors"
+      />
       <PageBanner
         eyebrow="Our Teaching Faculty"
         title="DVSA Approved Driving Instructors"

@@ -1,11 +1,17 @@
 import { MapPin } from "lucide-react";
 import { PageBanner } from "@/components/layout/PageBanner";
 import { PostcodeChecker } from "@/components/shared/PostcodeChecker";
+import { SeoHead } from "@/components/shared/SeoHead";
 import { COVERAGE_REGIONS } from "@/data/areas";
 
 export function Areas() {
   return (
     <>
+      <SeoHead
+        title="Areas Covered & Postcode Checker"
+        description="Check if PassDrive UK driving instructors cover your UK postcode across London, Surrey, and Kent borders."
+        path="/areas"
+      />
       <PageBanner
         eyebrow="Coverage Map"
         title="UK Areas & Test Centres Covered"

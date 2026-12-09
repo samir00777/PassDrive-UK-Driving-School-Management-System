@@ -1,9 +1,15 @@
 import { PageBanner } from "@/components/layout/PageBanner";
+import { SeoHead } from "@/components/shared/SeoHead";
 
 // PLACEHOLDER UK GDPR Privacy Policy — MUST undergo qualified UK legal review before production.
 export function Privacy() {
   return (
     <>
+      <SeoHead
+        title="Privacy Policy (UK GDPR)"
+        description="How PassDrive UK handles learner and instructor personal data under UK GDPR and the Data Protection Act 2018."
+        path="/privacy"
+      />
       <PageBanner
         eyebrow="UK GDPR & Data Protection"
         title="Privacy Policy"
