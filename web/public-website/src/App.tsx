@@ -13,7 +13,7 @@ import Home from "@/pages/Home";
 const Lessons = lazy(() => import("@/pages/Lessons"));
 const Instructors = lazy(() => import("@/pages/Instructors"));
 const Areas = lazy(() => import("@/pages/Areas"));
-const AboutPage = lazy(() => import("@/pages/AboutPage"));
+const About = lazy(() => import("@/pages/About"));
 const Contact = lazy(() => import("@/pages/Contact"));
 const Book = lazy(() => import("@/pages/Book"));
 const Privacy = lazy(() => import("@/pages/Privacy"));
@@ -48,7 +48,7 @@ export function App() {
                   <Route path="/lessons" element={<Lessons />} />
                   <Route path="/instructors" element={<Instructors />} />
                   <Route path="/areas" element={<Areas />} />
-                  <Route path="/about" element={<AboutPage />} />
+                  <Route path="/about" element={<About />} />
                   <Route path="/contact" element={<Contact />} />
                   <Route path="/book" element={<Book />} />
                   <Route path="/privacy" element={<Privacy />} />
