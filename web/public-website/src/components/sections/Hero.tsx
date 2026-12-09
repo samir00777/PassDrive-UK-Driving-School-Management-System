@@ -1,6 +1,7 @@
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
 import { Link } from "react-router-dom";
+import { PostcodeChecker } from "@/components/shared/PostcodeChecker";
 import { AnimatedGradientText } from "@/components/ui/animated-gradient-text";
 import BlurText from "@/components/ui/blur-text";
 import { ShimmerButton } from "@/components/ui/shimmer-button";
@@ -97,6 +98,11 @@ export function Hero() {
               <CheckCircle2 className="h-4 w-4 text-gold" aria-hidden="true" />
               No Hidden Booking Fees
             </span>
+          </div>
+
+          {/* Inline UK postcode coverage checker */}
+          <div className="mt-8 max-w-xl">
+            <PostcodeChecker variant="hero" />
           </div>
         </motion.div>
       </div>
