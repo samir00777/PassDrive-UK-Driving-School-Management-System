@@ -1,4 +1,4 @@
-import { extractOutwardCode } from "@/lib/validation";
+import { extractOutwardCode } from "@/lib/postcode";
 
 export interface CoverageRegion {
   region: string;

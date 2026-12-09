@@ -11,7 +11,7 @@ export function FAQ() {
     <section id="faq" aria-labelledby="faq-heading" className="bg-white py-20 sm:py-24">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <div className="text-center">
-          <p className="text-xs font-semibold tracking-[0.22em] text-gold-dark uppercase">
+          <p className="text-xs font-semibold tracking-[0.22em] text-[#735911] uppercase">
             {FAQ_CONTENT.eyebrow}
           </p>
           <h2

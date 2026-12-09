@@ -10,7 +10,7 @@ export function About() {
         {/* Left column: editorial heritage narrative */}
         <BlurFade inView delay={0.05}>
           <div>
-            <p className="text-xs font-semibold tracking-[0.22em] text-gold-dark uppercase">
+            <p className="text-xs font-semibold tracking-[0.22em] text-[#735911] uppercase">
               {ABOUT_CONTENT.eyebrow}
             </p>
             <h2

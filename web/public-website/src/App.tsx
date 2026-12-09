@@ -7,8 +7,9 @@ import { Navbar } from "@/components/layout/Navbar";
 import { ScrollToTop } from "@/components/layout/ScrollToTop";
 import { CookieConsentBanner } from "@/components/shared/CookieConsentBanner";
 import { FloatingContactButtons } from "@/components/shared/FloatingContactButtons";
+import Home from "@/pages/Home";
 
-const Home = lazy(() => import("@/pages/Home"));
+// Lazy-load secondary routes so initial load of Home has zero route-chunk waterfall
 const Lessons = lazy(() => import("@/pages/Lessons"));
 const Instructors = lazy(() => import("@/pages/Instructors"));
 const Areas = lazy(() => import("@/pages/Areas"));

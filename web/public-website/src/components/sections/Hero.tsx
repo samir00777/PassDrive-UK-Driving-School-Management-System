@@ -25,9 +25,9 @@ export function Hero() {
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
-          initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.55, ease: "easeOut" }}
+          initial={shouldReduceMotion ? false : { y: 10 }}
+          animate={{ y: 0 }}
+          transition={{ duration: 0.35, ease: "easeOut" }}
           className="max-w-3xl"
         >
           {/* Heritage pill badge */}
@@ -49,7 +49,10 @@ export function Hero() {
           >
             <BlurText
               text={HERO_CONTENT.headline}
-              delay={70}
+              delay={25}
+              stepDuration={0.18}
+              blur={0}
+              distance={12}
               animateBy="words"
               direction="bottom"
               trigger="load"

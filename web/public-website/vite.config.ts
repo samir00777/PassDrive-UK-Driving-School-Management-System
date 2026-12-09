@@ -11,6 +11,24 @@ export default defineConfig({
       "@": path.resolve(import.meta.dirname, "./src"),
     },
   },
+  build: {
+    rolldownOptions: {
+      output: {
+        manualChunks(id) {
+          if (
+            id.includes("node_modules/react-dom") ||
+            id.includes("node_modules/react/") ||
+            id.includes("node_modules/react-router")
+          ) {
+            return "react-vendor";
+          }
+          if (id.includes("node_modules/motion")) {
+            return "motion-vendor";
+          }
+        },
+      },
+    },
+  },
   server: {
     proxy: {
       // Forward /api requests during local development to the Django backend

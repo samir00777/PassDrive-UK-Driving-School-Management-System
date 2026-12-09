@@ -13,7 +13,7 @@ export function Testimonials() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-xs font-semibold tracking-[0.22em] text-gold-dark uppercase">
+          <p className="text-xs font-semibold tracking-[0.22em] text-[#735911] uppercase">
             {TESTIMONIALS_CONTENT.eyebrow}
           </p>
           <h2
@@ -47,6 +47,7 @@ export function Testimonials() {
             >
               <div>
                 <div
+                  role="img"
                   className="flex items-center gap-1"
                   aria-label={`${item.rating} out of 5 stars`}
                 >

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Cookie, Settings2, X } from "lucide-react";
 import { Link } from "react-router-dom";
 
@@ -41,10 +41,33 @@ function saveConsent(preferences: CookiePreferences): void {
 
 export function CookieConsentBanner() {
   const [consent, setConsent] = useState<CookiePreferences | null>(() => readStoredConsent());
+  const [ready, setReady] = useState(false);
   const [showSettings, setShowSettings] = useState(false);
   const [analyticsEnabled, setAnalyticsEnabled] = useState(false);
 
-  if (consent !== null) {
+  // Wait until web fonts settle (or max 500ms) so the fixed banner never triggers a CLS font-swap shift
+  useEffect(() => {
+    let active = true;
+    const timer = window.setTimeout(() => {
+      if (active) setReady(true);
+    }, 500);
+
+    if (typeof document !== "undefined" && "fonts" in document) {
+      document.fonts.ready.then(() => {
+        if (active) {
+          window.clearTimeout(timer);
+          setReady(true);
+        }
+      });
+    }
+
+    return () => {
+      active = false;
+      window.clearTimeout(timer);
+    };
+  }, []);
+
+  if (consent !== null || !ready) {
     return null;
   }
 
