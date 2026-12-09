@@ -1,5 +1,6 @@
 import { ArrowRight, ChevronRight } from "lucide-react";
 import { Link } from "react-router-dom";
+import { AboutHistory } from "@/components/sections/AboutHistory";
 import { ABOUT_CTA, ABOUT_HERO } from "@/data/about";
 
 // Public About Us page (/about). Reuses Navbar and Footer provided by App.tsx.
@@ -46,17 +47,10 @@ export function About() {
         </div>
       </section>
 
-      {/* Section slots to be populated in Steps 3–5 */}
-      <section aria-labelledby="history-heading" className="bg-cream py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2
-            id="history-heading"
-            className="font-heading text-3xl font-semibold text-racing-green-dark"
-          >
-            Our History in Ruislip
-          </h2>
-        </div>
-      </section>
+      {/* Section 1: Our History in Ruislip */}
+      <AboutHistory />
+
+      {/* Section slots to be populated in Steps 4–5 */}
 
       <section aria-labelledby="mission-heading" className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
