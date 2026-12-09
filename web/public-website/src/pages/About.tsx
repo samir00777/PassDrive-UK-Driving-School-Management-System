@@ -1,5 +1,6 @@
 import { ArrowRight, ChevronRight } from "lucide-react";
 import { Link } from "react-router-dom";
+import { AboutConduct } from "@/components/sections/AboutConduct";
 import { AboutHistory } from "@/components/sections/AboutHistory";
 import { AboutMission } from "@/components/sections/AboutMission";
 import { ABOUT_CTA, ABOUT_HERO } from "@/data/about";
@@ -54,18 +55,8 @@ export function About() {
       {/* Section 2: Our Mission: Patient Tuition */}
       <AboutMission />
 
-      {/* Section slot to be populated in Step 5 */}
-
-      <section aria-labelledby="conduct-heading" className="bg-cream py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2
-            id="conduct-heading"
-            className="font-heading text-3xl font-semibold text-racing-green-dark"
-          >
-            Our Commitment to the DVSA Code of Conduct
-          </h2>
-        </div>
-      </section>
+      {/* Section 3: Our Commitment to the DVSA Code of Conduct */}
+      <AboutConduct />
 
       {/* CTA Banner */}
       <section aria-labelledby="about-cta-heading" className="bg-white py-16 sm:py-20">
